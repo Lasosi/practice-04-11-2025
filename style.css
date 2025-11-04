@@ -1,0 +1,55 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background-image: linear-gradient(to right, pink, violet);
+  background-size: cover;
+  min-height: 100vh;
+  font-family: sans-serif;
+  
+}
+.section {
+  max-width: 500px;
+  min-width: 300px;
+  width: 95%;
+  background-color: brown;
+  margin: auto;
+  color: white;
+  border-radius: 10px;
+  padding: 20px;
+}
+h1 {
+  text-align: center;
+}
+.form {
+  gap: 20px;
+}
+.form,
+.form > label {
+  display: flex;
+  flex-direction: column;
+}
+.form > label > input,
+.form > label > select,
+.form > label > textarea {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+   
+}
+.form>button{
+    background-color: rgb(255, 91, 118);
+    color: inherit;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 1.1em;
+    cursor: pointer;
+}
+.form>button:hover{
+    background-color: rgb(191, 50, 73);
+}
+.form p{
+    margin: 0;
+}

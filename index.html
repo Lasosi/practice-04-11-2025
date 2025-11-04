@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Анкета</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <section class="section">
+      <h1>Анкета</h1>
+      <form class="form" action="">
+        <label><span>Ваше ім'я:</span><input name="name" type="text" /></label>
+        <label><span>Email:</span><input name="email" type="email" /></label>
+        <label><span>Улюблений фільм:</span><input name="movie" type="text" /></label>
+        <label><span>Улюблений жанр музики:</span>
+          <select name="genre">
+            <option value="Rock">Рок</option>
+            <option value="Pop">Поп</option>
+            <option value="Jazz">Джаз</option>
+            <option value="Electric">Електронна</option>
+          </select>
+        </label>
+        <label><span>Улюблена пора року:</span>
+          <select name="season">
+            <option value="spring">Весна</option>
+            <option value="summer">Літо</option>
+            <option value="winter">Зима</option>
+            <option value="Autumn">Осінь</option>
+          </select>
+        </label>
+        <div>
+          <p>Які у вас хобі?</p>
+          <label><input name="hobbie" type="checkbox" /><span>Спорт</span></label>
+          <label><input name="hobbie" type="checkbox" /><span>Музика</span></label>
+          <label><input name="hobbie" type="checkbox" /><span>Читання</span></label>
+          <label><input name="hobbie" type="checkbox" /><span>Відеоігри</span></label>
+        </div>
+        <div>
+          <p>Улюблений час доби:</p>
+          <label><input name="dayTime" type="radio" /><span>Ранок</span></label>
+          <label><input name="dayTime" type="radio" /><span>День</span></label>
+          <label><input name="dayTime" type="radio" /><span>Вечір</span></label>
+          <label><input name="dayTime" type="radio" /><span>Ніч</span></label>
+        </div>
+        <label><span>Коротко про ваше улюблене заняття:</span><textarea name="task" rows="4"></textarea></label>
+        <button type="submit">Надіслати анкету</button>
+      </form>
+    </section>
+  </body>
+</html>
